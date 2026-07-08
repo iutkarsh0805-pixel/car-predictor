@@ -11,7 +11,7 @@ import numpy as np
 from xgboost import XGBRegressor as xgb
 
 from datetime import datetime as dt
-
+st.set_page_config(page_title="Car Price Prediction", page_icon="🏎️", layout="wide")
 st.title("Car Prediction Model")
 st.write("You get the price of yout car with atmost Acurracy")
 yourname=st.text_input("Enter Your Name")
